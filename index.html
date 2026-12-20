@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyejin Kang</title>
+<meta name="claude:search" content="A personal academic homepage for an undergraduate AI student, in the style of a one-page researcher site. Visitors read a short bio, news, research projects with collapsible details and results tables, hackathon projects, experience, awards, education and certifications. Clean black-on-white layout with one figure per project.">
+<meta name="description" content="Hyejin Kang (강혜진) — undergraduate in Applied Artificial Intelligence at Sungkyunkwan University. Multimodal learning, computer vision and digital forensics.">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta property="og:title" content="Hyejin Kang (강혜진)">
+<meta property="og:description" content="Applied AI undergraduate at Sungkyunkwan University — multimodal learning, computer vision and digital forensics.">
+<meta property="og:image" content="https://mcguiver909.github.io/thumb.jpg">
+<meta property="og:url" content="https://mcguiver909.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef0f2);--mute:light-dark(#5b6470,#a3abb5);--line:light-dark(#e3e6ea,#262c33);--soft:light-dark(#f6f7f9,#161b21);--key:light-dark(#ffd84a,#ffd84a);--keyink:#101418;--link:light-dark(#0b4fd1,#8ab4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--mute);text-underline-offset:3px}
+a:hover{color:var(--link)}
+h1,h2,h3{line-height:1.12;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.scroll,pre{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+header .me{font-weight:800;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:18px;overflow-x:auto;font-size:15px}
+nav a{text-decoration:none;color:var(--mute);white-space:nowrap;padding:8px 0}
+nav a:hover{color:var(--ink)}
+@media(max-width:640px){nav .opt{display:none}}
+</style>
+<header><div class="wrap">
+  <a class="me" href="#top">Hyejin Kang</a>
+  <nav aria-label="Sections">
+    <a href="#news">News</a><a href="#research">Research</a><a href="#projects">Projects</a><a class="opt" href="#experience">Experience</a><a href="assets/Hyejin_Kang_CV.pdf">CV</a>
+  </nav>
+</div></header>
+
+<style>
+#top{padding:56px 0 40px}
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero .me{max-width:360px;justify-self:end;width:100%}
+.hero .me img{aspect-ratio:4/5;object-fit:cover}
+.hero h1{font-size:clamp(36px,5.2vw,52px);font-weight:800;letter-spacing:-.02em}
+.hero .kr{color:var(--mute);font-size:17px;margin:6px 0 20px}
+.hero p{margin:0 0 14px;max-width:62ch}
+.ri{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;font-weight:600}
+.ri li::before{content:"";display:inline-block;width:8px;height:8px;border:2px solid var(--ink);margin-right:8px;vertical-align:1px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn:hover{color:inherit;background:var(--soft)}.btn.fill:hover{background:var(--ink);color:var(--bg);opacity:.88}
+.email{font-size:14px;color:var(--mute);margin-top:12px}
+figure{margin:0}
+.hero figure img{width:100%;display:block;border:1px solid var(--line)}
+figcaption{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.45}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero .me{justify-self:start;max-width:280px;order:-1}}
+</style>
+<section id="top"><div class="wrap hero">
+  <div>
+    <h1>Hyejin Kang</h1>
+    <div class="kr">강혜진 · Sungkyunkwan University</div>
+    <p>I'm an undergraduate in <strong>Applied Artificial Intelligence</strong> at <strong>Sungkyunkwan University</strong> (SKKU), School of AI Convergence. I'm interested in <strong>generative models and the physical world they imitate</strong> — where generated videos break basic physics, how to catch it, and how to tell generated media from real.</p>
+    <p>Since September 2026 I've been a part-time research intern at the <strong>Cyber Security &amp; Digital Forensics Lab</strong> (advisor: Prof. Doowon Jeong), working on multimodal deepfake detection and on how far AI-assisted forensic analysis can be trusted.</p>
+    <ul class="ri">
+      <li>Multimodal Learning</li><li>Computer Vision</li><li>Digital Forensics</li>
+    </ul>
+    <div class="links">
+      <a class="btn fill" href="assets/Hyejin_Kang_CV.pdf">View CV</a>
+      <a class="btn" href="https://github.com/mcguiver909">GitHub</a>
+      <a class="btn" href="https://csdf.skku.edu/people/researcher#h.i2aehhx81wkv_l">CSDF Lab profile</a>
+      <a class="btn" href="mailto:mcguiver909@gmail.com">Email</a>
+    </div>
+    <div class="email">mcguiver909@gmail.com</div>
+  </div>
+  <figure class="me">
+    <img src="assets/profile.jpg" alt="Portrait of Hyejin Kang">
+  </figure>
+</div></section>
+
+<style>
+section.blk{padding:44px 0;border-top:1px solid var(--line)}
+section.blk>.wrap>h2{font-size:clamp(28px,3.6vw,36px);font-weight:800;letter-spacing:-.01em;margin-bottom:24px}
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
+.news li:last-child{border-bottom:0}
+.news time{font-weight:700;font-size:14.5px;color:var(--mute);padding-top:1px}
+@media(max-width:520px){.news li{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<section class="blk" id="news"><div class="wrap">
+  <h2>News</h2>
+  <ul class="news">
+    <li><time>Dec 2026</time><div>Presented <a href="#matter"><strong>Matter Matters</strong></a> as the final project for Intelligent Vision.</div></li>
+    <li><time>Nov 2026</time><div>Received the <strong>Bronze Award</strong> at the 2026 AI+X Hackathon (SKKU × ACRYL) for <a href="#acryl">ACRYL ONE</a>.</div></li>
+    <li><time>Oct 2026</time><div>Received the <strong>Silver Award</strong> at the 6th SKKU AI Hackathon for <a href="#sai">SAI</a>.</div></li>
+    <li><time>Sep 2026</time><div>Joined the <strong>Cyber Security &amp; Digital Forensics Lab</strong> at SKKU as a part-time research intern.</div></li>
+    <li><time>Sep 2026</time><div>Became <strong>president of UAIS</strong>, the School of AI Convergence student club.</div></li>
+    <li><time>Sep 2026</time><div>Became <strong>A-2 Session Lead</strong> for the 5th cohort of <a href="https://skkubrain.com/">brAIn</a>, the SKKU AI Society.</div></li>
+    <li><time>Sep 2026</time><div>Completed <strong>LG Aimers 9th cohort</strong>, LG AI Research.</div></li>
+    <li><time>Aug 2026</time><div>Finished the <strong>brAIn Research Program</strong> report on <a href="#brp">residual gating for audio watermarks</a> under neural codec resynthesis.</div></li>
+    <li><time>Mar 2026</time><div>Joined the <a href="https://skkubrain.com/">brAIn</a> executive board as <strong>A-2 Deputy Session Lead</strong> for the 4th cohort.</div></li>
+  </ul>
+</div></section>
+
+<style>
+.item{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:32px;padding:30px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item>figure img{width:100%;display:block;border:1px solid var(--line);background:#fff}
+.meta{font-size:14px;color:var(--mute);font-weight:600;display:flex;flex-wrap:wrap;gap:4px 12px}
+.meta b{color:var(--ink)}
+.prize{background:var(--key);color:var(--keyink);padding:0 6px;font-weight:800}
+.item h3{font-size:clamp(21px,2.4vw,25px);font-weight:800;margin:6px 0 4px}
+.sub{color:var(--mute);font-size:15px;margin-bottom:10px}
+.item p{margin:0 0 10px}
+.kpi{display:flex;flex-wrap:wrap;gap:10px 28px;margin:14px 0}
+.kpi div{line-height:1.25}
+.kpi strong{display:block;font-size:24px;font-weight:800}
+.kpi strong mark{background:var(--key);color:var(--keyink);padding:0 4px}
+.kpi span{font-size:13.5px;color:var(--mute)}
+.by{font-size:14.5px;color:var(--mute);margin:8px 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tags a,.tags span{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--line);font-size:14px;font-weight:700;text-decoration:none}
+.tags a:hover{border-color:var(--ink);color:var(--ink)}
+.tags span{color:var(--mute);font-weight:600}
+details{margin-top:6px}
+summary{cursor:pointer;font-weight:800;font-size:15px;min-height:36px;display:flex;align-items:center;gap:6px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:18px}
+details[open] summary::after{content:"−"}
+summary:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.det{padding:6px 0 4px;border-top:1px solid var(--line);margin-top:6px}
+.det h4{font-size:15px;margin:16px 0 4px}
+.det p,.det li{font-size:15px}
+.det ul{margin:4px 0 8px;padding-left:20px}
+.det figure{margin:12px 0}
+.det figure img{width:100%;border:1px solid var(--line);background:#fff}
+.note{font-size:13.5px;color:var(--mute)}
+.figs{display:grid;gap:28px;align-content:start}
+.figs img{width:100%;display:block;border:1px solid var(--line);background:#fff}
+.figs figcaption{color:var(--ink);font-size:13.5px;margin-top:8px}
+.item.wide{grid-template-columns:minmax(0,1fr);gap:18px}
+.item.wide>figure{max-width:900px}
+@media(max-width:820px){.item{grid-template-columns:minmax(0,1fr);gap:16px}}
+</style>
+<section class="blk" id="research"><div class="wrap">
+  <h2>Research</h2>
+
+  <article class="item" id="matter">
+    <div class="figs">
+      <figure><img src="assets/matter_fig1.jpg" alt="Four generated videos (Veo 3.1, Hailuo 2.3, Sora 2, Kling 2.5) as RGB frames with SAM 3.1 masks, MoGe-3 depth, RAFT flow and DINOv2 features 0.5 s before and after an object vanishes or appears."><figcaption><b>Figure 1.</b> What MATTER measures 0.5 s before and after an event.</figcaption></figure>
+      <figure><img src="assets/matter_fig2.jpg" alt="MATTER overview: input video and event, frozen perception (SAM 3.1, MoGe-3, RAFT, DINOv2), measured context in seven groups, and a verifier that combines the context with a VideoMAE score."><figcaption><b>Figure 2.</b> Overview of MATTER.</figcaption></figure>
+    </div>
+    <div>
+      <div class="meta"><b>Sep – Dec 2026</b><span>Course project · Intelligent Vision (COM3034)</span></div>
+      <h3>Matter Matters</h3>
+      <div class="sub">Context-Aware Verification of Object Permanence in Generated Videos</div>
+      <p>Video generators can make clips that look real, yet objects in them still break basic physics: a bottle disappears mid-scene, or a mug appears out of nowhere. These glitches often last under a second, so a single score for the whole video easily misses them.</p>
+      <p>MATTER checks <strong>one moment at a time</strong>. Given the time an object vanishes or appears, it looks at the second around it with frozen vision models and asks whether anything physical explains the change — a hand covering the object, or the object leaving the frame. The verdict is built from <strong>52 named measurements</strong>, so you can see why a moment was flagged.</p>
+      <div class="kpi">
+        <div><strong><mark>0.605</mark></strong><span>AUROC, MATTER (full)</span></div>
+        <div><strong>0.481</strong><span>AUROC, fine-tuned VideoMAE</span></div>
+        <div><strong>52</strong><span>measured context features</span></div>
+      </div>
+      <div class="note">Physion-Large, tracker-silent events vs. time-matched moments of the same video, 5-fold CV over scenes.</div>
+      <div class="by">Hyejin Kang*, Jayeon Park* (*equal contribution) · I designed the method and evaluation protocol and ran all experiments.</div>
+      <div class="tags">
+        <a href="https://github.com/mcguiver909/MATTER">Code</a>
+        <span>Full report available on request</span>
+      </div>
+      <details>
+        <summary>Details</summary>
+        <div class="det">
+          <h4>Problem</h4>
+          <p>Physical-plausibility evaluators mostly give one score per video, and brief violations — a bottle that disappears for a second, a mug that appears from nowhere — slip through. A tracker alone can't tell a violation from an object hidden by a hand, one that left the frame, or one the tracker lost.</p>
+          <h4>Method</h4>
+          <ul>
+            <li><strong>Perceive.</strong> SAM 3.1 tracks caption nouns plus hands and tools; MoGe-3 gives depth, RAFT optical flow, DINOv2 appearance. All frozen.</li>
+            <li><strong>Measure.</strong> A 52-dimensional context vector within t* ± 1 s, in seven groups (visibility 9, spatial &amp; occlusion 12, relational 9, identity 5, flow 5, motion 1, appearance 11).</li>
+            <li><strong>Verify.</strong> A logistic regression over the context features plus a fine-tuned VideoMAE-B score. Only the verifier and VideoMAE are trained, so each weight reads as how much one measurement moves the decision.</li>
+          </ul>
+          <h4>Shortcut-aware protocol</h4>
+          <p>Simple controls were solvable without looking at the event: track-break status alone gave AUROC 0.91, and whether a time sat on the annotators' 0.1 s grid gave up to 0.81. The final protocol compares each violation with time-matched moments of its own video, rounded to the same grid, and splits events by whether the tracker saw a change.</p>
+          <h4>Results (tracker-silent events)</h4>
+          <div class="scroll"><table>
+            <thead><tr><th>Verifier input</th><th>Physion-Large AUROC [95% CI]</th><th>Physion-Small AUROC</th></tr></thead>
+            <tbody>
+              <tr><td>VideoMAE baseline</td><td>0.481 [0.447, 0.514]</td><td>0.586</td></tr>
+              <tr><td>MATTER · visibility only</td><td>0.529 [0.492, 0.564]</td><td>0.580</td></tr>
+              <tr><td>MATTER · context only</td><td>0.561 [0.528, 0.594]</td><td>0.590</td></tr>
+              <tr><td>MATTER · full</td><td><strong>0.605</strong> [0.573, 0.638]</td><td>0.585</td></tr>
+            </tbody>
+          </table></div>
+          <p>Appearance and identity — the groups that ask whether the same object continues — added the most over visibility (+0.077 and +0.050 AUROC on Physion-Large).</p>
+          <h4>Limitations</h4>
+          <ul>
+            <li>On the held-out Physion-Small split (76 scored scenes) VideoMAE was also informative and MATTER did not improve on it; the split is too small to settle this.</li>
+            <li>Object selection is the weak point: in a blind check of 100 violations, the selected track matched the intended object in 90% of tracker-visible but only 36% of tracker-silent events.</li>
+            <li>Only events whose object appears in the caption are scored (708 of 1,451 on Physion-Large). Every verifier stayed at AUROC ≤ 0.61 — single-event verification is hard, even for annotators (κ = 0.53 on objects).</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </article>
+
+
+
+  <article class="item" id="lab">
+    <div style="grid-column:1/-1">
+      <div class="meta"><b>Sep 2026 – Present</b><span>Cyber Security &amp; Digital Forensics Lab, Dept. of Forensic Sciences, SKKU · Advisor: Prof. Doowon Jeong</span></div>
+      <h3>Lab research</h3>
+      <p>The CSDF Lab builds the technical and legal groundwork for digital-evidence forensics, from artifact analysis to forensics of and with AI. I work on the AI-forensics side: detecting manipulated media and checking whether AI-assisted forensic analysis can be trusted.</p>
+      <ul class="rows">
+        <li><time>Sep 2026 – Present</time><div><strong>Explainable Multimodal Deepfake Detection</strong> <span class="note">(in progress)</span><span>Development of high real-world accuracy deepfake detection and blocking · Ministry of Science and ICT &amp; AI Singapore, Korea–Singapore Joint Grant (2025–2028) · participating researcher</span></div></li>
+        <li id="qlang"><time>Dec 2026 – Present</time><div><strong>Same Evidence, Different Languages</strong> <span class="note">(in progress)</span><span>Does an LLM's forensic analysis of the same English evidence change when the question is asked in another language? A controlled comparison on public forensic benchmarks that separates the language effect from run-to-run variation and translation quality.</span></div></li>
+        <li><time>2026</time><div><strong>Intelligent Automation of Digital Evidence Selection</strong><span>Selecting digital evidence from case documents based on search-and-seizure warrants · National Security Research Institute (NSR)</span></div></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="item" id="brp">
+    <div class="figs">
+      <figure><img src="assets/brp_fig1.jpg" alt="Overview of the bounded residual gate: a frozen AlignMark embedder produces a watermark residual, a compact CNN predicts a local scale map from four conditioning channels, and the gated residual is reconstructed under a non-increasing residual budget."><figcaption><b>Figure 1.</b> Overview of the bounded residual gate on top of frozen AlignMark.</figcaption></figure>
+    </div>
+    <div>
+      <div class="meta"><b>Summer 2026</b><span>brAIn Research Program (BRP)</span></div>
+      <h3>Residual Gating under Neural Codec Resynthesis</h3>
+      <div class="sub">An Empirical Study of Placement, Guidance, and Channel Selection for Audio Watermarking</div>
+      <p>Under an unseen neural codec (FACodec), a frozen AlignMark watermark collapses from 100% to 28.2% 16-bit exact-match accuracy. We asked whether that comes from where the residual is placed, and found the answer is mostly no: a lightweight <strong>bounded gate</strong> that learns to redistribute the residual — within the original budget — recovers far more than relocating it.</p>
+      <div class="kpi">
+        <div><strong>28.2% → <mark>45.5%</mark></strong><span>exact-match accuracy, unseen codec</span></div>
+        <div><strong>+17.3 pp</strong><span>no extra residual budget</span></div>
+      </div>
+      <div class="by">Yeonjae Jung, Minseong Kim, Hyejin Kang, Hyunyoung Cho</div>
+      <div class="tags"><span>Full report available on request</span></div>
+      <details>
+        <summary>Details</summary>
+        <div class="det">
+          <p>We center evaluation on 16-bit exact match, since one wrong bit means complete misattribution. Relocating the residual toward attack-surviving regions did not help; a learned gate did, but no specific guide map beat matched controls, so the evidence points to learned redistribution itself rather than a particular guide.</p>
+        </div>
+      </details>
+    </div>
+  </article>
+</div></section>
+
+<section class="blk" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+
+  <article class="item" id="sai">
+    <figure><img src="assets/sai_framework.jpg" alt="SAI framework in five steps: sign up; collect interest data from YouTube, LinkedIn and free text; extract and clean interests with Qwen and Gemini; form groups by matching score; talk with ice-breaking topics."></figure>
+    <div>
+      <div class="meta"><b>Oct 2026</b><span>6th SKKU AI Hackathon</span><span class="prize">Silver Award</span></div>
+      <h3>SAI (사이) — Social AI for Ice-breaking</h3>
+      <div class="sub">Finding what strangers can talk about, and who should sit together</div>
+      <p>At a first club meeting or a 30-person team dinner, people struggle to find common ground. SAI builds an interest profile from YouTube subscriptions and playlists, a LinkedIn profile or free text, matches people by embedding similarity, suggests <strong>"bridge" topics</strong> when nobody overlaps exactly, and <strong>splits the whole group into tables at once</strong>.</p>
+      <p class="note">Qwen3-Embedding for matching · Gemini for interests and bridge topics · CP-SAT for group assignment</p>
+      <div class="tags"><a href="https://github.com/mcguiver909/SAI">Code</a></div>
+    </div>
+  </article>
+
+  <article class="item" id="acryl">
+    <figure><img src="assets/acryl_demo.jpg" alt="ACRYL ONE demo screen: company context panel on the left, a Gemini consultation chat in the middle, and consultation notes on the right."></figure>
+    <div>
+      <div class="meta"><b>Oct – Nov 2026</b><span>2026 AI+X Hackathon (SKKU × ACRYL)</span><span class="prize">Bronze Award</span></div>
+      <h3>ACRYL ONE — AI Sales Concierge</h3>
+      <div class="sub">From one conversation to a booked meeting</div>
+      <p>In ACRYL's own CRM, 84.7% of 2,748 trade-show prospects never entered the sales pipeline and only 0.5% reached a meeting. ACRYL ONE reads a prospect's homepage or brochure, holds a Gemini consultation, <strong>checks that every extracted requirement actually appears in what the customer said</strong>, scores the lead and hands a meeting brief to the sales team.</p>
+      <p class="note">Gemini for consultation · logistic regression for lead priority · Supabase for the sales DB</p>
+      <div class="tags"><a href="https://github.com/mcguiver909/Organic-Intelligence">Code</a></div>
+    </div>
+  </article>
+
+  <style>
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 32px}
+  .card{padding:22px 0;border-bottom:1px solid var(--line)}
+  .card h3{font-size:19px;font-weight:800;margin:4px 0 6px}
+  .card p{margin:0 0 8px;font-size:15px}
+  .more{margin-top:10px}
+  .more>summary{display:none}
+  .clist{margin:0 0 10px;padding-left:18px;font-size:15px}
+  .seebtn{font:inherit;font-weight:800;font-size:15px;min-height:40px;padding:0;background:none;border:0;color:var(--ink);cursor:pointer}
+  .seebtn:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+  </style>
+  <div class="grid">
+    <div class="card">
+      <div class="meta"><b>Summer 2026</b><span>LG Aimers 9th · Phase 2 hackathon</span></div>
+      <h3>Pre-pitch baseball pitch-control model</h3>
+      <p>Predicted the probability that a KBO pitch lands as intended, using CatBoost and LightGBM ensembles, historical features and time-aware validation.</p>
+    </div>
+    <div class="card">
+      <div class="meta"><b>Summer 2026</b></div>
+      <h3>S-Connect</h3>
+      <p>Social-isolation risk scores for Seoul's 25 districts, combining single-person-household demographics, mental-health indicators and service access.</p>
+    </div>
+    <div class="card">
+      <div class="meta"><b>2025 – 2026</b><span>Undergraduate courses</span></div>
+      <h3>Course projects</h3>
+      <ul class="clist">
+        <li>댓글 관객석 — MCU box office from YouTube comments</li>
+        <li>Tagly — never leave without it</li>
+        <li>Landfit AI</li>
+        <li>LawGPT</li>
+      </ul>
+      <button type="button" class="seebtn" id="seeCourse" aria-controls="courseMore" aria-expanded="false">See details +</button>
+    </div>
+  </div>
+  <details class="more" id="courseMore">
+    <summary>Course projects</summary>
+    <div class="grid">
+    <div class="card">
+      <div class="meta"><b>Fall 2026</b><span>Culture Content &amp; NLP (CNT3054)</span></div>
+      <h3>댓글 관객석 — MCU box office from YouTube comments</h3>
+      <p>Predicts Korean admissions for MCU films from pre-release YouTube comments (266,352 comments, 166 videos), labeled with an LLM for sentiment, fatigue and viewing intent, and turns four audience types into chat personas.</p>
+      <div class="tags"><a href="https://github.com/mcguiver909/mcu-boxoffice-persona">Code</a></div>
+    </div>
+    <div class="card">
+      <div class="meta"><b>Fall 2026</b><span>AI Service Design</span></div>
+      <h3>Tagly — never leave without it</h3>
+      <p>Smart-sticker service for everyday items: a mobile web app that builds a daily packing list from your schedule, calendar and weather, built from a Figma prototype.</p>
+      <div class="tags"><a href="https://github.com/mcguiver909/AI-Service-Design">Code</a></div>
+    </div>
+    <div class="card">
+      <div class="meta"><b>Spring 2026</b><span>Introduction to AI · Team lead</span></div>
+      <h3>Landfit AI</h3>
+      <p>Map-based decision support for local governments: filters 300 synthetic land parcels and recommends public uses from land, access, demographic, regulatory and economic features.</p>
+    </div>
+    <div class="card">
+      <div class="meta"><b>Fall 2025</b><span>Problem Solving &amp; Computational Thinking · Team lead</span></div>
+      <h3>LawGPT</h3>
+      <p>Category- and button-driven web app that organizes everyday legal information for SKKU students.</p>
+    </div>
+    </div>
+  </details>
+</div></section>
+
+<style>
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.rows li:last-child{border-bottom:0}
+.rows time{font-weight:700;font-size:14.5px;color:var(--mute)}
+.rows strong{display:inline}
+.rows div>span:last-child{display:block}
+.rows span{color:var(--mute);font-size:15px}
+@media(max-width:560px){.rows li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="blk" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <ul class="rows">
+    <li><time>Sep 2026 – Present</time><div><strong>Part-time Research Intern</strong><span>Cyber Security &amp; Digital Forensics Lab, SKKU · Advisor: Prof. Doowon Jeong</span></div></li>
+    <li><time>Sep 2026 – Present</time><div><strong>President, UAIS</strong><span>Student club of the School of AI Convergence · ML/DL, AI paper discussions, linear algebra<br>Peer study on GANs and diffusion models through SKKU Share via AI (Dec 2026 – Present)</span></div></li>
+    <li><time>Sep 2026 – Present</time><div><strong>Session Lead (A-2), <a href="https://skkubrain.com/">brAIn</a> — SKKU AI Society</strong><span>5th cohort · executive board, PR &amp; design team</span></div></li>
+    <li><time>Sep 2026 – Present</time><div><strong>Paper Study, <a href="https://skkubrain.com/">brAIn</a> — SKKU AI Society</strong><span>5th cohort · reviewed papers in my research interests</span></div></li>
+    <li><time>Mar – Aug 2026</time><div><strong>Deputy Session Lead (A-2), <a href="https://skkubrain.com/">brAIn</a> — SKKU AI Society</strong><span>4th cohort · executive board, PR &amp; design team</span></div></li>
+    <li><time>Jun – Sep 2026</time><div><strong>LG Aimers 9th, Phase 1 &amp; 2</strong><span>LG AI Research · AI curriculum and online hackathon (11 weeks)</span></div></li>
+    <li><time>Jun – Jul 2026</time><div><strong>MLVU Study, SKKU Share via AI</strong><span>Peer study on SNU Data Science's Machine Learning for Visual Understanding (Prof. Joonseok Lee) · weekly presentations on ViTs, detection, segmentation, multimodal learning and VAEs</span></div></li>
+    <li><time>2026</time><div><strong>MLDL I study</strong><span>SNU Data Science (Prof. Joonseok Lee) · planned and ran weekly sessions</span></div></li>
+  </ul>
+</div></section>
+
+<section class="blk" id="awards"><div class="wrap two">
+  <div>
+    <h2 style="font-size:clamp(28px,3.6vw,36px);font-weight:800;margin-bottom:24px">Awards</h2>
+    <ul class="rows">
+      <li><time>Nov 2026</time><div><strong>Bronze Award, 2026 AI+X Hackathon</strong><span>SKKU School of AI Convergence × ACRYL · <a href="#acryl">ACRYL ONE</a></span></div></li>
+      <li><time>Oct 2026</time><div><strong>Silver Award, 6th SKKU AI Hackathon</strong><span>SKKU Dept. of Computer Education × School of AI Convergence · <a href="#sai">SAI</a></span></div></li>
+    </ul>
+  </div>
+  <div id="education">
+    <h2 style="font-size:clamp(28px,3.6vw,36px);font-weight:800;margin-bottom:24px">Education</h2>
+    <ul class="rows">
+      <li><time>2025 – Present</time><div><strong>Sungkyunkwan University, Seoul</strong><span>B.S. candidate, School of AI Convergence · Applied Artificial Intelligence major (글로벌융합학부 인공지능융합전공)<br>GPA 4.35 / 4.50</span></div></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="blk" id="skills"><div class="wrap">
+  <h2>Skills &amp; Certifications</h2>
+  <div class="two">
+    <ul class="rows">
+      <li><time>Languages</time><div><strong>Python, TypeScript / JavaScript, R, SQL</strong><span>PyTorch, scikit-learn, CatBoost / LightGBM, Next.js, React Native (Expo), Supabase</span></div></li>
+    </ul>
+    <ul class="rows">
+      <li><time>Sep 2025</time><div><strong>ADsP — Advanced Data Analytics Semi-Professional</strong><span>Korea Data Agency · national certificate</span></div></li>
+      <li><time>Aug 2025</time><div><strong>R Big Data — Intermediate</strong><span>Research Institute of Applied Statistics, SKKU</span></div></li>
+      <li><time>Sep 2026</time><div><strong>LG Aimers 9th — certificate of completion</strong><span>LG AI Research · Ministry of Employment and Labor youth work-experience program</span></div></li>
+      <li><time>Jul 2026</time><div><strong>5th Forensic Science Investigation Workshop</strong><span>Hongik University Bio-Health Convergence program</span></div></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="blk" id="service"><div class="wrap">
+  <h2>Public Service</h2>
+  <ul class="rows">
+    <li><time>Jun – Sep 2026</time><div><strong>Law Consumers Alliance volunteer program (summer)</strong><span>Translated the constitution of the Solomon Islands and analyzed Supreme Court decisions.</span></div></li>
+    <li><time>Jan – Mar 2026</time><div><strong>Law Consumers Alliance volunteer program (winter)</strong><span>Translated the constitutions of Zambia and Albania, checked local-government pledge implementation, and analyzed Supreme Court decisions.</span></div></li>
+    <li><time>Jul 2025 – Feb 2026</time><div><strong>Child tutor and GED-preparation mentor</strong><span>Local community center</span></div></li>
+  </ul>
+  <p class="note" style="margin-top:14px">168.3 hours of verified volunteer service in total.</p>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<footer><div class="wrap"><span>© 2026 Hyejin Kang</span><span>Last updated: December 2026</span></div></footer>
+
+<script>
+{
+  const b=document.getElementById('seeCourse'),d=document.getElementById('courseMore');
+  if(b&&d){b.addEventListener('click',()=>{d.open=!d.open;b.setAttribute('aria-expanded',d.open);b.textContent=d.open?'Hide details −':'See details +';if(d.open)d.scrollIntoView({behavior:'smooth',block:'start'});});}
+}
+</script>
+</body>
+</html>
