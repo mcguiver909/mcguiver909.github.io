@@ -171,8 +171,7 @@ summary:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(-
       <p>Video generators can make clips that look real, yet objects in them still break basic physics: a bottle disappears mid-scene, or a mug appears out of nowhere. These glitches often last under a second, so a single score for the whole video easily misses them.</p>
       <p>MATTER checks <strong>one moment at a time</strong>. Given the time an object vanishes or appears, it looks at the second around it with frozen vision models and asks whether anything physical explains the change — a hand covering the object, or the object leaving the frame. The verdict is built from <strong>52 named measurements</strong>, so you can see why a moment was flagged.</p>
       <div class="kpi">
-        <div><strong><mark>0.605</mark></strong><span>AUROC, MATTER (full)</span></div>
-        <div><strong>0.481</strong><span>AUROC, fine-tuned VideoMAE</span></div>
+        <div><strong>0.481 → <mark>0.605</mark></strong><span>AUROC, fine-tuned VideoMAE → MATTER</span></div>
         <div><strong>52</strong><span>measured context features</span></div>
       </div>
       <div class="note">Physion-Large, tracker-silent events vs. time-matched moments of the same video, 5-fold CV over scenes.</div>
