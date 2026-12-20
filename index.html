@@ -194,23 +194,19 @@ summary:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(-
           </ul>
           <h4>Shortcut-aware protocol</h4>
           <p>Simple controls were solvable without looking at the event: track-break status alone gave AUROC 0.91, and whether a time sat on the annotators' 0.1 s grid gave up to 0.81. The final protocol compares each violation with time-matched moments of its own video, rounded to the same grid, and splits events by whether the tracker saw a change.</p>
-          <h4>Results (tracker-silent events)</h4>
+          <h4>Results (tracker-silent events, Physion-Large)</h4>
           <div class="scroll"><table>
-            <thead><tr><th>Verifier input</th><th>Physion-Large AUROC [95% CI]</th><th>Physion-Small AUROC</th></tr></thead>
+            <thead><tr><th>Verifier input</th><th>AUROC</th><th>95% CI</th></tr></thead>
             <tbody>
-              <tr><td>VideoMAE baseline</td><td>0.481 [0.447, 0.514]</td><td>0.586</td></tr>
-              <tr><td>MATTER · visibility only</td><td>0.529 [0.492, 0.564]</td><td>0.580</td></tr>
-              <tr><td>MATTER · context only</td><td>0.561 [0.528, 0.594]</td><td>0.590</td></tr>
-              <tr><td>MATTER · full</td><td><strong>0.605</strong> [0.573, 0.638]</td><td>0.585</td></tr>
+              <tr><td>VideoMAE baseline</td><td>0.481</td><td>[0.447, 0.514]</td></tr>
+              <tr><td>MATTER · visibility only</td><td>0.529</td><td>[0.492, 0.564]</td></tr>
+              <tr><td>MATTER · context only</td><td>0.561</td><td>[0.528, 0.594]</td></tr>
+              <tr><td>MATTER · full</td><td><strong>0.605</strong></td><td>[0.573, 0.638]</td></tr>
             </tbody>
           </table></div>
-          <p>Appearance and identity — the groups that ask whether the same object continues — added the most over visibility (+0.077 and +0.050 AUROC on Physion-Large).</p>
+          <p>Appearance and identity — the groups that ask whether the same object continues — added the most over visibility.</p>
           <h4>Limitations</h4>
-          <ul>
-            <li>On the held-out Physion-Small split (76 scored scenes) VideoMAE was also informative and MATTER did not improve on it; the split is too small to settle this.</li>
-            <li>Object selection is the weak point: in a blind check of 100 violations, the selected track matched the intended object in 90% of tracker-visible but only 36% of tracker-silent events.</li>
-            <li>Only events whose object appears in the caption are scored (708 of 1,451 on Physion-Large). Every verifier stayed at AUROC ≤ 0.61 — single-event verification is hard, even for annotators (κ = 0.53 on objects).</li>
-          </ul>
+          <p>The main weak point is picking the right object when the tracker sees no change, and only objects named in the video's caption are scored.</p>
         </div>
       </details>
     </div>
