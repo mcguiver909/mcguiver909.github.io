@@ -219,7 +219,7 @@ summary:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(-
       <div class="meta"><b>Sep 2026 – Present</b><span>Cyber Security &amp; Digital Forensics Lab, Dept. of Forensic Sciences, SKKU · Advisor: Prof. Doowon Jeong</span></div>
       <h3>Lab research</h3>
       <p>The CSDF Lab builds the technical and legal groundwork for digital-evidence forensics, from artifact analysis to forensics of and with AI. I work on the AI-forensics side: detecting manipulated media and checking whether AI-assisted forensic analysis can be trusted.</p>
-      <ul class="rows">
+      <ul class="rows labrows">
         <li><time>Sep 2026 – Present</time><div><strong>Explainable Multimodal Deepfake Detection</strong> <span class="note">(in progress)</span><span>Development of high real-world accuracy deepfake detection and blocking · Ministry of Science and ICT &amp; AI Singapore, Korea–Singapore Joint Grant (2025–2028) · participating researcher</span></div></li>
         <li id="qlang"><time>Dec 2026 – Present</time><div><strong>Same Evidence, Different Languages</strong> <span class="note">(in progress)</span><span>Does an LLM's forensic analysis of the same English evidence change when the question is asked in another language? A controlled comparison on public forensic benchmarks that separates the language effect from run-to-run variation and translation quality.</span></div></li>
         <li><time>2026</time><div><strong>Intelligent Automation of Digital Evidence Selection</strong><span>Selecting digital evidence from case documents based on search-and-seizure warrants · National Security Research Institute (NSR)</span></div></li>
@@ -348,6 +348,8 @@ summary:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(-
 .rows strong{display:inline}
 .rows div>span:last-child{display:block}
 .rows span{color:var(--mute);font-size:15px}
+.labrows strong{font-size:clamp(21px,2.4vw,25px);font-weight:800;line-height:1.2}
+.labrows li{padding:16px 0}
 @media(max-width:560px){.rows li{grid-template-columns:minmax(0,1fr);gap:2px}}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px}
 @media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
